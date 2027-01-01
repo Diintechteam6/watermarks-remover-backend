@@ -31,6 +31,8 @@
 !/compose-check.sh
 !/compose.yaml
 !/CONTRIBUTING.md
+!/install-skill.sh
+!/install_skill.py
 !/LICENSE
 !/Makefile
 !/pytest.ini
