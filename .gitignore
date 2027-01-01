@@ -27,6 +27,7 @@
 !/tests/**
 !/.coderabbit.yaml
 !/.dockerignore
+!/Dockerfile
 !/.env.example
 !/.gitignore
 !/.pre-commit-hooks.yaml
