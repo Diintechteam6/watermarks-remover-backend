@@ -118,7 +118,8 @@ MAX_BATCH_FILES = int(os.environ.get("WATERMARKS_MAX_BATCH_FILES", "50"))
 CORS_ORIGINS = {
     o.strip().rstrip("/")
     for o in os.environ.get(
-        "WATERMARKS_CORS_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173"
+        "WATERMARKS_CORS_ORIGINS",
+        "http://localhost:5173,http://127.0.0.1:5173,https://watermarks-remover-frontend.vercel.app",
     ).split(",")
     if o.strip()
 }
