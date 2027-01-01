@@ -6,6 +6,8 @@
 !/.claude-plugin/**
 !/hooks/
 !/hooks/**
+!/integrations/
+!/integrations/**
 !/.github/
 !/.github/**
 !/benchmarks/
@@ -16,6 +18,7 @@
 !/docs/**
 !/service/
 !/service/**
+!/skills/
 !/skills/remove-ai-marks/
 !/skills/remove-ai-marks/**
 !/skills/clean-user-facing-text/
